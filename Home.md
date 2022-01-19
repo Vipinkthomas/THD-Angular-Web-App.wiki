@@ -1,4 +1,4 @@
-![images_bg](uploads/22fde7a4af61beaf49dca4cade24d034/images_bg.jpg)
+![images_bg]()
 
 # Logo
 ![download](uploads/3dd9b055d8199089823c7b9aa7a8ed52/download.jpg)
